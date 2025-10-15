@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Throws Collection</title>
+  <style>
+    body {
+      background: #fffaf0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 40px;
+      color: #4a3c31;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3.2rem;
+      color: #a0522d;
+      margin-bottom: 10px;
+      font-weight: 900;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    p.description {
+      max-width: 700px;
+      margin: 0 auto 40px auto;
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #7a5a42;
+      line-height: 1.5;
+    }
+
+    .throws-container {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .throw-card {
+      background: #f8efe7;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(160, 82, 45, 0.2);
+      width: 280px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .throw-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(160, 82, 45, 0.4);
+    }
+
+    .throw-image {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background-size: cover;
+      background-position: center;
+      border-bottom: 6px solid #a0522d;
+      transition: transform 0.4s ease;
+    }
+
+    .throw-card:hover .throw-image {
+      transform: scale(1.07);
+    }
+
+    .throw-content {
+      padding: 20px 25px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .throw-content h3 {
+      color: #a0522d;
+      font-weight: 800;
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+    }
+
+    .throw-content p {
+      color: #705540;
+      font-size: 1rem;
+      margin-bottom: 20px;
+      flex-grow: 1;
+      line-height: 1.4;
+    }
+
+    .throw-price {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #7b3f00;
+      background-color: #fbe7d6;
+      padding: 8px 16px;
+      border-radius: 15px;
+      align-self: flex-start;
+      border: 2px solid #7b3f00;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .throw-card:hover .throw-price {
+      background-color: #7b3f00;
+      color: #fffaf0;
+    }
+
+    @media (max-width: 700px) {
+      .throws-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Throws</h1>
+  <p class="description">Wrap yourself in warmth and style with our premium collection of throws — soft, cozy, and perfect for every room.</p>
+
+  <div class="throws-container">
+    <article class="throw-card" role="region" aria-label="Chunky Knit Throw">
+      <div class="throw-image" style="background-image: url('t1.jpg');"></div>
+      <div class="throw-content">
+        <h3>Chunky Knit Throw</h3>
+        <p>Handcrafted oversized knit throw in warm ivory. Adds texture and a cozy vibe to your living room or bedroom.</p>
+        <div class="throw-price">₹2,199</div>
+      </div>
+    </article>
+
+    <article class="throw-card" role="region" aria-label="Soft Wool Blend Throw">
+      <div class="throw-image" style="background-image: url('t2.jpg');"></div>
+      <div class="throw-content">
+        <h3>Soft Wool Blend Throw</h3>
+        <p>Luxuriously soft wool blend throw with subtle patterns. Perfect for chilly evenings and elegant interiors.</p>
+        <div class="throw-price">₹2,799</div>
+      </div>
+    </article>
+
+    <article class="throw-card" role="region" aria-label="Plaid Cotton Throw">
+      <div class="throw-image" style="background-image: url('t3.jpg');"></div>
+      <div class="throw-content">
+        <h3>Plaid Cotton Throw</h3>
+        <p>Classic plaid cotton throw in warm tones, breathable and stylish — ideal for layering any sofa or chair.</p>
+        <div class="throw-price">₹1,499</div>
+      </div>
+    </article>
+
+    <article class="throw-card" role="region" aria-label="Faux Fur Throw">
+      <div class="throw-image" style="background-image: url('t4.jpg');"></div>
+      <div class="throw-content">
+        <h3>Faux Fur Throw</h3>
+        <p>Sumptuously soft faux fur throw adds a layer of luxe comfort and glamor to your home decor.</p>
+        <div class="throw-price">₹3,199</div>
+      </div>
+    </article>
+  </div>
+
+</body>
+</html>  convered light 

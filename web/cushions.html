@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cushions Collection</title>
+  <style>
+    /* Reset & Base */
+    * {
+      box-sizing: border-box;
+      margin: 0; padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: #fff8f0;
+      color: #3a3a3a;
+      padding: 50px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 900;
+      margin-bottom: 10px;
+      color: #d35400;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      text-align: center;
+    }
+
+    p.subtitle {
+      max-width: 700px;
+      text-align: center;
+      margin-bottom: 40px;
+      font-weight: 500;
+      font-size: 1.2rem;
+      color: #7f4e1e;
+    }
+
+    .cushion-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    .cushion-card {
+      background: #fce6d8;
+      border-radius: 20px;
+      box-shadow: 0 12px 25px rgba(211, 115, 30, 0.3);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cushion-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 50px rgba(211, 115, 30, 0.5);
+    }
+
+    .cushion-image {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background-size: cover;
+      background-position: center;
+      border-bottom: 6px solid #d35400;
+      transition: transform 0.4s ease;
+    }
+
+    .cushion-card:hover .cushion-image {
+      transform: scale(1.05);
+    }
+
+    .cushion-content {
+      padding: 20px 25px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .cushion-content h3 {
+      font-size: 1.7rem;
+      margin-bottom: 10px;
+      color: #d35400;
+      font-weight: 800;
+    }
+
+    .cushion-content p {
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #6e3b00;
+      margin-bottom: 20px;
+    }
+
+    .cushion-price {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #b24700;
+      align-self: flex-start;
+      border: 2px solid #b24700;
+      padding: 6px 14px;
+      border-radius: 12px;
+      background: #ffeedf;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .cushion-card:hover .cushion-price {
+      background: #b24700;
+      color: #fff8f0;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Cushions</h1>
+  <p class="subtitle">Add comfort and vibrant style to your living space with our exclusive cushion collection — where colors meet cozy textures.</p>
+
+  <div class="cushion-grid">
+
+    <article class="cushion-card" role="region" aria-label="Boho Patterned Cushion">
+      <div class="cushion-image" style="background-image: url('c1.jpg');"></div>
+      <div class="cushion-content">
+        <h3>Boho Patterned Cushion</h3>
+        <p>Bright, eclectic patterns that bring life to any sofa or bed. Perfect for adding a playful touch to your home decor.</p>
+        <div class="cushion-price">₹999</div>
+      </div>
+    </article>
+
+    <article class="cushion-card" role="region" aria-label="Velvet Luxe Cushion">
+      <div class="cushion-image" style="background-image: url('c2.jpg');"></div>
+      <div class="cushion-content">
+        <h3>Velvet Luxe Cushion</h3>
+        <p>Soft velvet texture in rich jewel tones for a touch of luxury and warmth to your living room or bedroom.</p>
+        <div class="cushion-price">₹1,299</div>
+      </div>
+    </article>
+
+    <article class="cushion-card" role="region" aria-label="Minimalist Linen Cushion">
+      <div class="cushion-image" style="background-image: url('c3.jpg');"></div>
+      <div class="cushion-content">
+        <h3>Minimalist Linen Cushion</h3>
+        <p>Clean and neutral tones crafted from natural linen fabric to complement modern minimalist spaces.</p>
+        <div class="cushion-price">₹799</div>
+      </div>
+    </article>
+
+    <article class="cushion-card" role="region" aria-label="Faux Fur Cozy Cushion">
+      <div class="cushion-image" style="background-image: url('c4.jpg');"></div>
+      <div class="cushion-content">
+        <h3>Faux Fur Cozy Cushion</h3>
+        <p>Perfect for chilly evenings, this cushion offers a plush, furry texture that invites relaxation and comfort.</p>
+        <div class="cushion-price">₹1,499</div>
+      </div>
+    </article>
+
+  </div>
+
+</body>
+</html>
+
+

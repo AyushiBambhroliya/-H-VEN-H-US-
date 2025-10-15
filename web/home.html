@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haven Haus - Home</title>
+  <style>
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e2e8f0, #f4f4f4);
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      max-width: 1000px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 25px;
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      z-index: 1000;
+      margin-bottom: 30px;
+    }
+
+    .brand {
+      font-size: 28px;
+      font-weight: 800;
+      font-family: 'Georgia', serif;
+      letter-spacing: 2px;
+      color: #1e293b;
+      display: flex;
+      align-items: center;
+    }
+
+    .brand span {
+      color: #2563eb;
+      margin-left: 6px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    nav a {
+      margin-left: 18px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #475569;
+      font-size: 16px;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background-color: #2563eb;
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #2563eb;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .search-bar {
+      margin-left: 25px;
+      position: relative;
+    }
+
+    .search-bar input {
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .search-bar input:focus {
+      border-color: #2563eb;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 900px;
+      background: white;
+      padding: 40px 50px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      animation: fadeIn 0.6s ease-in-out;
+    }
+
+    h2 {
+      font-size: 36px;
+      color: #1e293b;
+      margin-bottom: 20px;
+      text-align: center;
+      font-family: 'Georgia', serif;
+      letter-spacing: 1.5px;
+    }
+
+    h3 {
+      margin-top: 50px;
+      font-size: 26px;
+      color: #334155;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 6px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+    }
+
+    p, ul, li {
+      font-size: 18px;
+      color: #475569;
+      margin-top: 15px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    /* Product List */
+    #product-search-results {
+      margin-top: 40px;
+    }
+
+    #product-list {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+    }
+
+    #product-list li {
+      background: #f1f5f9;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      transition: background 0.3s ease;
+    }
+
+    #product-list li:hover {
+      background: #e2e8f0;
+    }
+
+    /* Social & Newsletter */
+    .social-links, .newsletter-signup {
+      margin-top: 30px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .social-links a,
+    .newsletter-signup button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 16px;
+      box-shadow: 0 4px 8px rgba(37, 99, 235, 0.3);
+      transition: background-color 0.3s ease;
+    }
+
+    #backToTop {
+      position: fixed;
+      bottom: 40px;
+      right: 30px;
+      display: none;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 12px 18px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      transition: background-color 0.3s ease;
+      z-index: 999;
+    }
+
+    #backToTop:hover {
+      background-color: #1e40af;
+    }
+
+    .social-links a:hover,
+    .newsletter-signup button:hover {
+      background: #1e40af;
+    }
+
+    .newsletter-signup input[type="email"] {
+      padding: 12px 16px;
+      border: 2px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 16px;
+      width: 250px;
+      outline-offset: 2px;
+    }
+
+    .newsletter-signup input[type="email"]:focus {
+      border-color: #2563eb;
+    }
+
+    .scroll-test {
+      margin-top: 1200px;
+      font-weight: bold;
+      color: green;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-top: 10px;
+      }
+
+      .search-bar {
+        margin: 15px 0 0 0;
+        width: 100%;
+      }
+
+      .newsletter-signup {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .newsletter-signup input[type="email"] {
+        width: 100%;
+      }
+
+      .container {
+        padding: 30px 20px;
+      }
+
+      h2 {
+        font-size: 28px;
+      }
+
+      h3 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="brand">HΛVEN <span>HΛUS</span></div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="furniture.html">Furniture</a>
+      <a href="lighting.html">Lighting</a>
+      <a href="wall.html">Wall Art</a>
+      <a href="bedding.html">Bedding</a>
+      <a href="decor.html">Decor</a>
+      <a href="book.html">book</a>
+      <a href="cushions.html">Cushions</a>
+       <a href="throws.html">Throws</a>
+       <a href="candle.html">Candles</a>
+       <a href="clock.html">Clocks</a>
+    </nav>
+    <div class="search-bar">
+      <input type="text" id="product-search" placeholder="Search products..." />
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    <h2>Welcome to Haven Haus</h2>
+    <p>
+      Discover premium furniture, lighting, and wall art that transform your house into a home.
+      We combine modern style with timeless craftsmanship.
+    </p>
+
+    <h3>Why Choose Us?</h3>
+    <ul>
+      <li>✨ Elegant designs</li>
+      <li>🪑 Premium quality materials</li>
+      <li>💎 Affordable luxury</li>
+      <li>❤️ Dedicated to customer satisfaction</li>
+    </ul>
+
+    <h3>Our Product Range</h3>
+    <p>
+      From handcrafted wooden furniture to ambient lighting fixtures and captivating wall art, our curated collection has something for every style and space.
+    </p>
+
+    <h3>Sustainability Commitment</h3>
+    <p>
+      At Haven Haus, we believe in responsible design. Many of our products use sustainably harvested wood, eco-friendly finishes, and recycled materials.
+    </p>
+
+    <h3>Customer Experience</h3>
+    <p>
+      Shopping with us means more than just buying furniture — it's an experience. Our team offers design advice, customization, and reliable delivery.
+    </p>
+
+    <h3>Stay Connected</h3>
+    <p>
+      Follow us for style inspiration and product previews. Subscribe to our newsletter for access to sales, discounts, and decor tips.
+    </p>
+
+    <div class="social-links">
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+      <a href="#">Facebook</a>
+    </div>
+
+    <div class="newsletter-signup">
+      <input type="email" placeholder="Enter your email" />
+      <button type="button">Subscribe</button>
+    </div>
+
+    <!-- Product Search Results -->
+    <div id="product-search-results">
+      <h3>Product List</h3>
+      <ul id="product-list">
+        <li>Modern Sofa</li>
+        <li>LED Pendant Light</li>
+        <li>Abstract Wall Art</li>
+        <li>Cozy Throw Blanket</li>
+        <li>Wooden Bookshelf</li>
+        <li>Vintage Clock</li>
+        <li>Velvet Cushion</li>
+        <li>Ceramic Vase</li>
+        <li>Queen Bed Frame</li>
+        <li>Aromatic Scented Candle</li>
+        <li>Glass Coffee Table</li>
+        <li>Marble Side Table</li>
+        <li>Indoor Plant Stand</li>
+        <li>Rustic Dining Set</li>
+        <li>Metal Floor Lamp</li>
+        <li>Macrame Wall Hanging</li>
+        <li>Framed Botanical Prints</li>
+        <li>Tufted Headboard</li>
+        <li>Decorative Wall Mirror</li>
+        <li>Minimalist Desk Chair</li>
+        <li>Industrial Ceiling Light</li>
+        <li>Soft Knit Throw</li>
+        <li>Leather Lounge Chair</li>
+        <li>Fluffy Area Rug</li>
+        <li>Terracotta Planter</li>
+        <li>Woven Storage Basket</li>
+        <li>Floating Wood Shelves</li>
+        <li>Reclaimed Wood Console Table</li>
+        <li>Modern Dresser</li>
+        <li>Geometric Table Lamp</li>
+      </ul>
+    </div>
+
+    <p class="scroll-test">Scroll test ✅</p>
+  </div>
+
+  <footer style="margin-top: 80px; padding: 40px 20px; background-color: #1e293b; color: white; text-align: center; border-radius: 12px;">
+    <h4 style="font-size: 20px; margin-bottom: 15px;">🌿 Haven Haus</h4>
+    <p style="max-width: 600px; margin: auto; font-size: 16px;">
+      Modern. Mindful. Made for You. Discover timeless pieces crafted with love and sustainability in mind.
+    </p>
+    <div style="margin-top: 20px;">
+      <a href="#" style="margin: 0 10px; color: #cbd5e1; text-decoration: none;">Privacy Policy</a> |
+      <a href="#" style="margin: 0 10px; color: #cbd5e1; text-decoration: none;">Terms of Use</a> |
+      <a href="#" style="margin: 0 10px; color: #cbd5e1; text-decoration: none;">Contact</a>
+    </div>
+    <p style="margin-top: 20px; font-size: 14px; color: #94a3b8;">© 2025 Haven Haus. All rights reserved.</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" title="Back to top">⬆ Top</button>
+
+  <!-- JavaScript for Live Product Search and Back to Top -->
+  <script>
+    // Live Product Search
+    const searchInput = document.getElementById('product-search');
+    const productList = document.getElementById('product-list');
+    const items = productList.getElementsByTagName('li');
+
+    searchInput.addEventListener('input', function () {
+      const query = this.value.toLowerCase();
+      for (let i = 0; i < items.length; i++) {
+        const itemText = items[i].textContent.toLowerCase();
+        items[i].style.display = itemText.includes(query) ? 'list-item' : 'none';
+      }
+    });
+
+    // Back to Top Button
+    const backToTopButton = document.getElementById("backToTop");
+
+    window.onscroll = function () {
+      if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        backToTopButton.style.display = "block";
+      } else {
+        backToTopButton.style.display = "none";
+      }
+    };
+
+    backToTopButton.onclick = function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+  </script>
+
+</body>
+</html>
+

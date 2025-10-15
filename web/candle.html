@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Candle Collection</title>
+  <style>
+    body {
+      background-color: #111827;
+      color: #e0e7ff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      font-weight: 900;
+      letter-spacing: 4px;
+      margin-bottom: 10px;
+      color: #fbbf24; /* amber yellow */
+      text-transform: uppercase;
+      text-shadow: 0 0 12px #fbbf24;
+    }
+
+    p.description {
+      max-width: 700px;
+      margin: 0 auto 50px auto;
+      text-align: center;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #fde68a;
+      line-height: 1.6;
+    }
+
+    .lighting-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .lighting-card {
+      background: #1f2937;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(251, 191, 36, 0.3);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lighting-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 20px 40px rgba(251, 191, 36, 0.6);
+    }
+
+    .lighting-image {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background-size: cover;
+      background-position: center;
+      border-bottom: 6px solid #fbbf24;
+      transition: transform 0.4s ease;
+    }
+
+    .lighting-card:hover .lighting-image {
+      transform: scale(1.05);
+    }
+
+    .lighting-content {
+      padding: 20px 25px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .lighting-content h3 {
+      color: #fbbf24;
+      font-weight: 900;
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+
+    .lighting-content p {
+      color: #fde68a;
+      font-size: 1rem;
+      margin-bottom: 20px;
+      flex-grow: 1;
+      line-height: 1.5;
+    }
+
+    .lighting-price {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #b45309;
+      background-color: #fef3c7;
+      padding: 10px 18px;
+      border-radius: 20px;
+      align-self: flex-start;
+      border: 2px solid #b45309;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .lighting-card:hover .lighting-price {
+      background-color: #b45309;
+      color: #fef3c7;
+    }
+
+    @media (max-width: 700px) {
+      body {
+        margin: 20px;
+      }
+      h1 {
+        font-size: 2.4rem;
+      }
+      .lighting-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Lighting</h1>
+  <p class="description">Brighten your home with our curated lighting collection. Designed to enhance ambiance and style in every room.</p>
+
+  <div class="lighting-grid">
+    <article class="lighting-card" role="region" aria-label="Industrial Tripod Lamp">
+      <div class="lighting-image" style="background-image: url('c6.jpg');"></div>
+      <div class="lighting-content">
+        <h3>Industrial Tripod Lamp</h3>
+        <p>A retro-modern statement piece blending raw metal with warm light for living rooms and studios.</p>
+        <div class="lighting-price">₹3,499</div>
+      </div>
+    </article>
+
+    <article class="lighting-card" role="region" aria-label="Gold Pendant Lights">
+      <div class="lighting-image" style="background-image: url('c5.jpg');"></div>
+      <div class="lighting-content">
+        <h3>Gold Pendant Lights</h3>
+        <p>Elegant pendant lights that bring a touch of luxury to your dining area or kitchen.</p>
+        <div class="lighting-price">₹2,899</div>
+      </div>
+    </article>
+
+    <article class="lighting-card" role="region" aria-label="Rattan Woven Ceiling Light">
+      <div class="lighting-image" style="background-image: url('c7.jpg');"></div>
+      <div class="lighting-content">
+        <h3>Rattan Woven Ceiling Light</h3>
+        <p>Earthy texture and natural materials that create a warm and inviting ambiance.</p>
+        <div class="lighting-price">₹4,499</div>
+      </div>
+    </article>
+
+    <article class="lighting-card" role="region" aria-label="Crystal Wall Sconces">
+      <div class="lighting-image" style="background-image: url('c8.jpg' ); "></div>
+      <div class="lighting-content">
+        <h3>Crystal Wall Sconces</h3>
+        <p>Classic glamour that adds sparkle and elegance to hallways and bedrooms.</p>
+        <div class="lighting-price">₹2,299</div>
+      </div>
+    </article>
+  </div>
+
+</body>
+</html>
+
+
+
+

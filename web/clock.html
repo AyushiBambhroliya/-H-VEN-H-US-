@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clock Collection</title>
+  <style>
+    body {
+      background-color: #1f2937;
+      color: #e0e7ff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: 4px;
+      margin-bottom: 20px;
+      color: #a78bfa;
+      text-transform: uppercase;
+      text-shadow: 0 0 10px #a78bfa;
+    }
+
+    p.description {
+      max-width: 700px;
+      margin: 0 auto 50px auto;
+      text-align: center;
+      font-size: 1.25rem;
+      color: #c7d2fe;
+      line-height: 1.6;
+    }
+
+    .clock-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .clock-card {
+      background: #374151;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(167, 139, 250, 0.4);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .clock-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(167, 139, 250, 0.8);
+    }
+
+    .clock-image {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background-size: cover;
+      background-position: center;
+      border-bottom: 6px solid #a78bfa;
+      transition: transform 0.4s ease;
+    }
+
+    .clock-card:hover .clock-image {
+      transform: scale(1.05);
+    }
+
+    .clock-details {
+      padding: 20px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .clock-details h3 {
+      margin: 0 0 12px;
+      color: #a78bfa;
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .clock-details p {
+      flex-grow: 1;
+      font-size: 1rem;
+      color: #d1d5db;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .clock-price {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #7c3aed;
+      padding: 10px 16px;
+      border-radius: 25px;
+      background-color: #ede9fe;
+      width: fit-content;
+      align-self: flex-start;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .clock-card:hover .clock-price {
+      background-color: #7c3aed;
+      color: #ede9fe;
+    }
+
+    @media (max-width: 700px) {
+      body {
+        margin: 20px;
+      }
+      h1 {
+        font-size: 2.4rem;
+      }
+      .clock-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Clocks</h1>
+  <p class="description">Timeless design meets functionality. Explore our exclusive collection of clocks that add style and punctuality to your living space.</p>
+
+  <div class="clock-grid">
+    <article class="clock-card" role="region" aria-label="Minimalist Wall Clock">
+      <div class="clock-image" style="background-image: url('o1.jpg');"></div>
+      <div class="clock-details">
+        <h3>Minimalist Wall Clock</h3>
+        <p>A sleek and simple design with a black frame, perfect for modern interiors.</p>
+        <div class="clock-price">₹2,200</div>
+      </div>
+    </article>
+
+    <article class="clock-card" role="region" aria-label="Vintage Wooden Clock">
+      <div class="clock-image" style="background-image: url('o2.jpg');"></div>
+      <div class="clock-details">
+        <h3>Vintage Wooden Clock</h3>
+        <p>Classic design with rustic wooden finish, adding warmth and charm to any room.</p>
+        <div class="clock-price">₹3,500</div>
+      </div>
+    </article>
+
+    <article class="clock-card" role="region" aria-label="Abstract Art Clock">
+      <div class="clock-image" style="background-image: url('o3.jpg');"></div>
+      <div class="clock-details">
+        <h3>Abstract Art Clock</h3>
+        <p>Bold and artistic, this clock doubles as a statement piece for your wall.</p>
+        <div class="clock-price">₹4,000</div>
+      </div>
+    </article>
+
+    <article class="clock-card" role="region" aria-label="Classic Round Clock">
+      <div class="clock-image" style="background-image: url('o4.jpg');"></div>
+      <div class="clock-details">
+        <h3>Classic Round Clock</h3>
+        <p>Timeless round design with clean white face and bold numerals.</p>
+        <div class="clock-price">₹1,800</div>
+      </div>
+    </article>
+  </div>
+
+</body>
+</html>

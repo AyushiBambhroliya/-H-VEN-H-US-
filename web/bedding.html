@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HΛVEN HΛUS – Bedding Collection</title>
+  <style>
+    /* Reset and basics */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background: #fafafa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      height: 400px;
+      background: url('b5.jpg')  center /cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: self-end;
+      padding-bottom: 40px;
+      font-weight: 900;
+      font-size: 60px;
+      color: #fff;
+      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.7);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 40px auto 80px;
+      padding: 0 20px;
+    }
+
+    h1.section-title {
+      font-size: 2.75rem;
+      font-weight: 900;
+      text-align: center;
+      color: #555;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+
+    p.intro {
+      max-width: 700px;
+      margin: 0 auto 40px;
+      font-size: 1.125rem;
+      color: #666;
+      text-align: center;
+    }
+
+    /* Grid container */
+    .bedding-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .bedding-card {
+      background: white;
+      border-radius: 14px;
+      box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.1),
+        0 2px 8px rgba(0, 0, 0, 0.06);
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .bedding-card:hover {
+      transform: translateY(-10px);
+      box-shadow:
+        0 16px 40px rgba(0, 0, 0, 0.15),
+        0 4px 14px rgba(0, 0, 0, 0.1);
+    }
+
+    .bedding-image {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-bottom: 1px solid #eee;
+    }
+
+    .bedding-content {
+      padding: 22px 18px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .bedding-content h3 {
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: #222;
+      margin: 0 0 10px;
+      transition: color 0.3s ease;
+    }
+
+    .bedding-card:hover .bedding-content h3 {
+      color: #ff7e5f;
+    }
+
+    .bedding-content p.description {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+
+    .bedding-content p.price {
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: #ff7e5f;
+    }
+
+    footer {
+      background: #222;
+      color: #ddd;
+      text-align: center;
+      padding: 18px;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      header {
+        font-size: 40px;
+        padding-bottom: 30px;
+      }
+      h1.section-title {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Bedding Collection
+  </header>
+
+  <main>
+    <h1 class="section-title">Sleep Beautifully</h1>
+    <p class="intro">
+      Elevate your bedroom with our premium bedding sets — crafted with love, designed for comfort, and styled for modern elegance.
+    </p>
+
+    <div class="bedding-grid">
+
+      <div class="bedding-card">
+        <img class="bedding-image" src="C:\Users\Admin\Desktop\web/b1.jpg" alt="Soft Cotton Bedding Set">
+        <div class="bedding-content">
+          <h3>Soft Cotton Bedding Set</h3>
+          <p class="description">Light, breathable cotton for year-round comfort with a crisp, clean look.</p>
+          <p class="price">₹3,299</p>
+        </div>
+      </div>
+
+      <div class="bedding-card">
+        <img class="bedding-image" src="C:\Users\Admin\Desktop\web/b2.jpg" alt="Premium Linen Sheets">
+        <div class="bedding-content">
+          <h3>Premium Linen Sheets</h3>
+          <p class="description">Soft washed linen that breathes naturally, offering luxe texture and style.</p>
+          <p class="price">₹4,899</p>
+        </div>
+      </div>
+
+      <div class="bedding-card">
+        <img class="bedding-image" src="C:\Users\Admin\Desktop\web/b3.jpg" alt="Elegant Comforter Set">
+        <div class="bedding-content">
+          <h3>Elegant Comforter Set</h3>
+          <p class="description">Plush comforter with a smooth finish that adds a touch of elegance to any room.</p>
+          <p class="price">₹5,599</p>
+        </div>
+      </div>
+
+      <div class="bedding-card">
+        <img class="bedding-image" src="C:\Users\Admin\Desktop\web/b4.jpg" alt="Bohemian Quilt">
+        <div class="bedding-content">
+          <h3>Bohemian Quilt</h3>
+          <p class="description">Vibrant patterns and rich textures that add warmth and character to your bed.</p>
+          <p class="price">₹3,999</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    © 2025 HΛVEN HΛUS · Elegant Home Decor · contact@havenhaus.in
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HAVEN HAUS – Wall Art</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #121212;
+      color: #fff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1598300050943-e196c4c49d9e?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
+      height: 400px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding-bottom: 50px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+      font-size: 60px;
+      font-weight: bold;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 36px;
+      color: #00f0ff;
+      text-shadow: 0 0 10px #00f0ff;
+      margin: 40px 0 20px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #ccc;
+    }
+
+    .art-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      padding: 0 30px;
+      margin-bottom: 60px;
+    }
+
+    .art-card {
+      background-color: #1e1e1e;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    .art-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .art-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .art-info {
+      padding: 15px;
+    }
+
+    .art-info h3 {
+      margin: 0 0 10px;
+      color: #00f0ff;
+    }
+
+    .art-info p {
+      color: #bbb;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #0d1b2a;
+      color: white;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        font-size: 36px;
+        padding-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Wall Art Collection
+  </header>
+
+  <section>
+    <h2 class="section-title">Transform Your Walls</h2>
+    <p class="intro">
+      Elevate your interiors with our handpicked wall art pieces. From minimalist prints to bold canvas statements, each piece adds personality, texture, and depth to your home.
+    </p>
+
+    <div class="art-gallery">
+      <div class="art-card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Abstract Canvas">
+        <div class="art-info">
+          <h3>Abstract Canvas</h3>
+          <p>Bold strokes and deep colors bring modern flair to your living room.</p>
+        </div>
+      </div>
+
+      <div class="art-card">
+        <img src="C:\Users\Admin\Desktop\web/w1.jpg" alt="Nature Print">
+        <div class="art-info">
+          <h3>Nature Prints</h3>
+          <p>Calm greens and scenic landscapes bring the outside in.</p>
+        </div>
+      </div>
+
+      <div class="art-card">
+        <img src="C:\Users\Admin\Desktop\web/w2.jpg" alt="Line Art">
+        <div class="art-info">
+          <h3>Minimal Line Art</h3>
+          <p>Simple, elegant forms that speak volumes with less.</p>
+        </div>
+      </div>
+
+      <div class="art-card">
+        <img src="C:\Users\Admin\Desktop\web/w3.jpg" alt="Metal Wall Sculpture">
+        <div class="art-info">
+          <h3>Metal Wall Sculpture</h3>
+          <p>3D metallic structure that adds bold, industrial elegance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 HΛVEN HΛUS · Elegant Home Decor · contact@havenhaus.in
+  </footer>
+
+</body>
+</html>
